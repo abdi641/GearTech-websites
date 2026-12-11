@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | GearTech</title>
+    <link rel="stylesheet" href="my css.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- Shared header: logo on the left, navigation on the right -->
+    <header class="site-header">
+        <a href="index.html" class="site-logo">
+            <img src="images/geartech-logo.webp" alt="GearTech home" width="150" height="100">
+        </a>
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about us.html">About Us</a>
+            <a href="PC and Desktops.html">PC &amp; Desktops</a>
+            <a href="phones.html">Phones &amp; iPads</a>
+            <a href="contact us.html" aria-current="page">Contact Us</a>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1" class="contact-page">
+        <h1>Contact <span>Us</span></h1>
+        <p>Need help choosing an accessory? Explore our frequently asked questions or prepare a product enquiry.</p>
+        <div class="contact-panel">
+            <!-- No name attributes: form validation runs locally without transmitting entered details. -->
+            <form id="contact-form" class="contact-form" action="#enquiry-status" method="get" aria-describedby="form-note">
+                <p id="form-note" class="form-note">Online enquiries are currently unavailable. Please do not enter personal information. Fields marked * are required.</p>
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" placeholder="Full name" required>
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" placeholder="Email address" required>
+                <label for="topic">Enquiry Type *</label>
+                <select id="topic" required>
+                    <option value="">Choose a topic</option>
+                    <option>PC accessories</option>
+                    <option>Phone and tablet accessories</option>
+                    <option>General enquiry</option>
+                </select>
+                <label for="product">Product (optional)</label>
+                <select id="product">
+                    <option value="">Select a product</option>
+                    <optgroup label="PC &amp; Desktops">
+                        <option>Gaming Keyboard</option>
+                        <option>Gaming Mouse</option>
+                        <option>Gaming Headphones</option>
+                        <option>Computer Monitor</option>
+                    </optgroup>
+                    <optgroup label="Phones &amp; iPads">
+                        <option>Phone Case</option>
+                        <option>Fast Charger</option>
+                        <option>Tablet Case</option>
+                        <option>Stylus Pen</option>
+                    </optgroup>
+                </select>
+                <label for="message">Your Message *</label>
+                <textarea id="message" rows="5" maxlength="500" placeholder="How can we help?" required></textarea>
+                <p class="form-note">Maximum message length: 500 characters.</p>
+                <button type="submit">Review enquiry</button>
+            </form>
+            <p id="enquiry-status" class="enquiry-result" tabindex="-1">Your enquiry is ready to review. It has not been sent because online enquiries are currently unavailable.</p>
+        </div>
+        <section class="faq" aria-labelledby="faq-heading">
+            <h2 id="faq-heading">Frequently asked questions</h2>
+            <details><summary>How do I choose a compatible accessory?</summary><p>Check the model of your device and the connector or accessory specifications before choosing.</p></details>
+            <details><summary>Where can I find product specifications?</summary><p>Open the product specifications section on any product card to view its key features.</p></details>
+            <details><summary>What should I check before choosing a charger?</summary><p>Check the connector, power requirements and charging standards supported by your device.</p></details>
+            <details><summary>How do I choose a phone or tablet case?</summary><p>Check the exact device model and screen size to ensure the case fits correctly.</p></details>
+        </section>
+    </main>
+
+    <!-- Shared footer -->
+    <footer>
+        <p>&copy; 2026 GearTech. All rights reserved.</p>
+        <nav aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about us.html">About Us</a>
+            <a href="PC and Desktops.html">PC &amp; Desktops</a>
+            <a href="phones.html">Phones &amp; iPads</a>
+            <a href="contact us.html">Contact Us</a>
+        </nav>
+        <!-- Instagram link to New City College -->
+        <a class="footer-instagram" href="https://www.instagram.com/newcitycollegegroup/"
+           target="_blank" rel="noopener noreferrer">
+            <span class="instagram-icon" aria-hidden="true"></span>
+            New City College on Instagram
+        </a>
+    </footer>
+</body>
+</html>
